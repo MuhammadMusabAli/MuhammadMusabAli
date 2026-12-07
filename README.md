@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm Muhammad Musab Ali
 
-<!--
-**MuhammadMusabAli/MuhammadMusabAli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Software Engineering Student | Full-Stack Developer
+Building web and mobile applications, exploring AI, and turning ideas into practical software solutions.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Software Engineering Student
+
+      💻 Interested in Web & Mobile Development
+
+      🤖 Exploring Generative AI and Data Analytics
+
+      🚀 Always learning and building projects
+
+Tech Stack
+React
+JavaScript
+Node.js
+Python
+C#
+ASP.NET
+PHP
+Flutter
+Git
+GitHub
+
+
+Featured Projects
+
+• SkillSprint AI
+
+Generative AI learning application
+
+• React Landing Page
+
+Responsive React and Tailwind CSS project
+
+• Vehicle Tax Management System
+
+C# and object-oriented programming project
+
+Let's Connect
+
+LinkedIn | Portfolio | Email
