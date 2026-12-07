@@ -1,16 +1,13 @@
+
 # 👋 Hi, I'm Muhammad Musab Ali
 
 ### 🎓 Software Engineering Student | Aspiring Software Developer
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=9B7EDE&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Web+%26+Mobile+Applications;Exploring+Artificial+Intelligence;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=9B7EDE\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Building+Web+%26+Mobile+Applications;Exploring+Artificial+Intelligence;Learning+Something+New+Every+Day)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=9B7EDE&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Web+%26+Mobile+Applications;Exploring+Artificial+Intelligence;Learning+Something+New+Every+Day)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Software%20Development-9B7EDE?style=for-the-badge](https://img.shields.io/badge/Focus-Software%20Development-9B7EDE?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Passion-Technology-5865F2?style=for-the-badge](https://img.shields.io/badge/Passion-Technology-5865F2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Mindset-Always%20Learning-238636?style=for-the-badge](https://img.shields.io/badge/Mindset-Always%20Learning-238636?style=for-the-badge)" />
-\</p>
+![Focus](https://img.shields.io/badge/Focus-Software%20Development-9B7EDE?style=for-the-badge)
+![Passion](https://img.shields.io/badge/Passion-Technology-5865F2?style=for-the-badge)
+![Mindset](https://img.shields.io/badge/Mindset-Always%20Learning-238636?style=for-the-badge)
 
 ---
 
@@ -30,75 +27,77 @@ I'm a Software Engineering student passionate about building practical software 
 
 ## 🛠️ Technologies & Tools
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,python,cs,dart,php](https://skillicons.dev/icons?i=js,python,cs,dart,php)" />
-\</p>
+![Languages](https://skillicons.dev/icons?i=js,python,cs,dart,php)
 
-### Frontend Development
+**Frontend Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,react)
 
-### Backend Development
+**Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,dotnet](https://skillicons.dev/icons?i=nodejs,dotnet)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,dotnet)
 
-### Mobile Development
+**Mobile Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" />
-\</p>
+![Mobile](https://skillicons.dev/icons?i=flutter,dart)
 
-### Database & Development Tools
+**Database & Development Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode)" />
-\</p>
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode)
 
 ---
 
 ## 💻 Featured Projects
 
-### 1. 🚀 SkillSprint AI
+### 🚀 1. SkillSprint AI
 
 **Generative AI Project**
 
-A project focused on exploring the possibilities of Generative AI and developing AI-powered learning experiences.
+A project focused on exploring Generative AI and developing AI-powered learning experiences.
 
-**Technologies:** Generative AI, Python (where applicable)
+- Exploring practical applications of Generative AI.
+- Building an AI-focused learning experience.
 
-\<!-- Add your SkillSprint AI repository URL here when available -->
+**Technologies:** Add the actual technologies used in this project.
 
-### 2. 🌐 React Landing Page
+### 🌐 2. React Landing Page
 
 **Frontend Development Project**
 
-A web landing page project focused on building a modern user interface and practicing React-based frontend development.
+A web landing page focused on building a modern user interface using React.
 
-**Technologies:** React, JavaScript, HTML, CSS
+- Component-based development.
+- Responsive user interface.
+- Modern frontend development practices.
 
-\<!-- Add your React Landing Page repository URL here when available -->
+**Technologies:** React, JavaScript, HTML, CSS.
 
-### 3. 🚗 Vehicle Tax Management System
+### 🚗 3. Vehicle Tax Management System
 
 **C# Software Development Project**
 
-A vehicle tax management application developed as a software engineering assignment, focused on managing and calculating vehicle taxes using Object-Oriented Programming concepts.
+A vehicle tax management application developed as a software engineering assignment.
 
-**Technologies:** C#, Object-Oriented Programming
+- Vehicle tax management and calculations.
+- Object-Oriented Programming concepts.
+- C# application development.
 
-🔗 [View Repository](https://github.com/MuhammadMusabAli/Tool-Vehicle-Tax-Management-System-with-Static-Properties)
+**Technologies:** C#, OOP.
+
+[🔗 View Vehicle Tax Management System](https://github.com/MuhammadMusabAli/Tool-Vehicle-Tax-Management-System-with-Static-Properties)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=MuhammadMusabAli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MuhammadMusabAli\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadMusabAli&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadMusabAli\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MuhammadMusabAli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=MuhammadMusabAli&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=MuhammadMusabAli\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadMusabAli&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=MuhammadMusabAli&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -116,8 +115,8 @@ A vehicle tax management application developed as a software engineering assignm
 
 I'm always interested in learning, collaborating, and working on interesting software development projects.
 
-\<p align="center">   \<a href="[https://github.com/MuhammadMusabAli](https://github.com/MuhammadMusabAli)">     \<img src="[https://img.shields.io/badge/GitHub-MuhammadMusabAli-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MuhammadMusabAli-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-MuhammadMusabAli-181717?style=for-the-badge&logo=github)](https://github.com/MuhammadMusabAli)
 
-\<p align="center">   ⭐ Thanks for visiting my profile! Feel free to explore my repositories. \</p>
+⭐ Thanks for visiting my profile! Feel free to explore my repositories.
 
-\<p align="center">   \<i>"Building today, improving tomorrow."\</i> \</p>
+**"Building today, improving tomorrow."**
