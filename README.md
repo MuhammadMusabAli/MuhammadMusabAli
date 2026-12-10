@@ -1,3 +1,7 @@
+![Muhammad Musab Ali - Developer Banner](./github-banner.png)
+
+---
+
 
 # 👋 Hi, I'm Muhammad Musab Ali
 
